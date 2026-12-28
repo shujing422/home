@@ -39,7 +39,6 @@
     },
     "links": [
       { "id": "github", "label": "GitHub", "url": "https://github.com/shujing-CN" },
-      { "id": "blog", "label": "Blog (zh)", "url": "https://blog.qzq.asia" },
       { "id": "scholar", "label": "Google Scholar", "url": "" },
       { "id": "orcid", "label": "ORCID", "url": "" }
     ]
@@ -119,34 +118,6 @@
       "links": [
         { "label": "GitHub", "url": "https://github.com/shujing-CN" }
       ]
-    },
-    {
-      "year": "2026",
-      "category": "AI & Robotics",
-      "title": {
-        "en": "Vision-Guided Payload Drop Simulation",
-        "zh": "无人机视觉识别与投放仿真"
-      },
-      "summary": {
-        "en": "Closed-loop target detection and autonomous payload-drop flight control simulation built on ArduPilot SITL and Gazebo.",
-        "zh": "基于 ArduPilot SITL 与 Gazebo 搭建的目标视觉识别及自主载荷投放闭环飞控仿真系统。"
-      },
-      "tech": ["Computer Vision", "ArduPilot SITL", "Gazebo", "C++/Python"],
-      "links": []
-    },
-    {
-      "year": "2026",
-      "category": "AI & Robotics",
-      "title": {
-        "en": "Automated Character Skin Synthesis Pipeline",
-        "zh": "自动化双层皮肤生成管线"
-      },
-      "summary": {
-        "en": "End-to-end batch processing pipeline integrating Qwen-Image-Edit and MCSC V4 to synthesize 128x128 dual-layer skins.",
-        "zh": "集成 Qwen-Image-Edit 与 MCSC V4 的自动化批处理流水线，实现 128x128 双层角色皮肤合成。"
-      },
-      "tech": ["Python", "Diffusion Editing", "Batch Pipeline"],
-      "links": []
     },
     {
       "year": "2026",
