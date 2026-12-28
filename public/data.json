@@ -16,12 +16,12 @@
       "zh": "Ziquan Qiao"
     },
     "affiliation": {
-      "en": "Undergraduate in Metallurgical Engineering",
-      "zh": "冶金工程本科生"
+      "en": "Metallurgical Engineering",
+      "zh": "冶金工程"
     },
     "status": {
-      "en": "Open to research internships in summer 2027",
-      "zh": "寻求 2027 年暑期科研实习机会"
+      "en": "First-year undergraduate",
+      "zh": "本科一年级"
     },
     "email": {
       "user": "i",
@@ -29,12 +29,12 @@
     },
     "bio": {
       "en": [
-        "I’m a first-year undergraduate in metallurgical engineering. I study information retrieval and machine learning independently, with a focus on how models find the right element on a webpage.",
-        "When several links on a page say “Details,” which one answers the user’s question? I’m interested in how models use nearby text, page layout and HTML structure to tell those links apart."
+        "I’m a first-year undergraduate majoring in metallurgical engineering. I conduct independent research in information retrieval and machine learning, focusing on how models identify the webpage element most relevant to a user’s query.",
+        "When several links on a page are all labeled “View details,” how can a model tell which one the user wants? I study how surrounding text, visual layout, and DOM structure help distinguish these links."
       ],
       "zh": [
-        "我是冶金工程专业的大一学生，课余独立学习和研究信息检索与机器学习，尤其关注模型如何在网页上找到用户需要的元素。",
-        "比如，一个页面上有好几个“查看详情”，模型怎么知道用户想点哪一个？我想弄清楚，周围的文字、页面布局和 HTML 结构分别能提供哪些线索。"
+        "我是冶金工程专业的大一学生，课余独立开展信息检索与机器学习研究，主要关注模型如何在网页上找到与用户查询最相关的元素。",
+        "当网页上有多个写着“查看详情”的链接时，模型如何判断用户想点哪一个？我研究周围的文字、视觉布局和网页的 DOM 结构如何帮助模型区分这些链接。"
       ]
     },
     "links": [
@@ -72,8 +72,8 @@
           "zh": "多模态融合"
         },
         "desc": {
-          "en": "When text and visual cues disagree, when does it help to adjust their weights for each query?",
-          "zh": "当文字和视觉线索指向不同答案时，针对每个问题调整两者的权重，在什么情况下有效？"
+          "en": "If text and visual cues point to different answers, does adjusting their relative weights for each query improve ranking?",
+          "zh": "当文字和视觉线索指向不同答案时，根据每条查询调整两者的相对权重，能否改善排序效果？"
         },
         "tags": [
           "Text",
@@ -107,8 +107,8 @@
         "zh": "Rhino 8 手绘赛道生成器"
       },
       "summary": {
-        "en": "Draw a path or import a line drawing to build a track with curbs and terrain in Rhino. The tool can then create an Unreal Engine 5 first-person project and import the track as a playable map.",
-        "zh": "在 Rhino 中手绘路线或导入线稿，工具会平滑路径，生成跑道、路肩和地形，再创建 Unreal Engine 5 第一人称项目并导入地图。"
+        "en": "The tool smooths a hand-drawn path or a line extracted from an image, then generates a track, curbs, and terrain in Rhino. It can also create a first-person project in Unreal Engine 5 and import the map.",
+        "zh": "工具会平滑手绘路径或从图片中提取的线条，在 Rhino 中生成跑道、路肩和地形，还可创建 Unreal Engine 5 第一人称项目并导入地图。"
       },
       "tech": [
         "Python",
@@ -131,7 +131,7 @@
         "zh": "中英双语学术主页"
       },
       "summary": {
-        "en": "Both language versions of this site read from one JSON file. The same data is available through a profile API on Cloudflare Workers and Pages.",
+        "en": "The English and Chinese pages share a single JSON file with the profile API. The site supports deployment on Cloudflare Workers and Pages.",
         "zh": "本站的中英文页面共用一份 JSON 数据。网页和个人资料 API 读取同一份内容，支持部署到 Cloudflare Workers 和 Pages。"
       },
       "tech": [
@@ -148,25 +148,17 @@
       ]
     }
   ],
-  "news": [
-    {
-      "date": "2026-12",
-      "text": {
-        "en": "Published the source code for my bilingual homepage on GitHub.",
-        "zh": "在 GitHub 上公开了中英双语个人主页的源码。"
-      }
-    }
-  ],
+  "news": [],
   "honors": [
     {
       "year": "High School",
       "title": {
-        "en": "CSP-S, Second Prize",
-        "zh": "CSP-S 提高级二等奖"
+        "en": "CSP-S, Round 2 — Second Prize",
+        "zh": "CSP-S 提高组第二轮二等奖"
       },
       "note": {
-        "en": "CCF Certified Software Professional, Senior Division, Round 2",
-        "zh": "CCF 非专业级软件能力认证提高级第二轮"
+        "en": "China Computer Federation (CCF) · Senior Division",
+        "zh": "中国计算机学会（CCF）· 提高组"
       }
     },
     {
@@ -184,43 +176,31 @@
   "skills": [
     {
       "group": {
-        "en": "Programming",
-        "zh": "编程"
+        "en": "Programming languages",
+        "zh": "编程语言"
       },
       "items": [
         "Python",
-        "C/C++",
-        "JavaScript"
+        "C",
+        "C++"
       ]
     },
     {
       "group": {
-        "en": "Research tools",
-        "zh": "科研工具"
+        "en": "Research tools and environment",
+        "zh": "研究工具与环境"
       },
       "items": [
         "PyTorch",
-        "LaTeX"
-      ]
-    },
-    {
-      "group": {
-        "en": "Development tools",
-        "zh": "开发环境与工具"
-      },
-      "items": [
-        "Linux",
-        "Git",
-        "Rhino 8",
-        "Unreal Engine 5"
+        "Linux"
       ]
     }
   ],
   "cv": {
     "updated": "December 2026",
     "summary": {
-      "en": "To request my CV, email me at i@qzq.ac. The button below opens your email app.",
-      "zh": "如需简历，请联系 i@qzq.ac。点击下方按钮可打开邮件客户端。"
+      "en": "A PDF version of my CV is not available here. The button below opens an email draft.",
+      "zh": "本站暂未提供简历 PDF。点击下方按钮可撰写邮件。"
     }
   }
 }
