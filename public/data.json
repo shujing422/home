@@ -2,7 +2,7 @@
   "meta": {
     "domain": "qzq.ac",
     "lastUpdated": "2026-12",
-    "cvUrl": "./cv.pdf"
+    "cvUrl": "mailto:i@qzq.ac?subject=CV%20request"
   },
   "profile": {
     "monogram": "ZQ",
@@ -16,12 +16,12 @@
       "zh": "Ziquan Qiao"
     },
     "affiliation": {
-      "en": "Independent Researcher",
-      "zh": "独立研究者 (Independent Researcher)"
+      "en": "Undergraduate in Metallurgical Engineering",
+      "zh": "冶金工程本科生"
     },
     "status": {
-      "en": "Open to Summer 2027 Research Internships",
-      "zh": "开放 2027 暑期科研实习 / 访问机会"
+      "en": "Open to research internships in summer 2027",
+      "zh": "寻求 2027 年暑期科研实习机会"
     },
     "email": {
       "user": "i",
@@ -29,131 +29,131 @@
     },
     "bio": {
       "en": [
-        "I conduct independent research in machine learning and large language models, focusing on multimodal webpage understanding, webpage element ranking, and controlled diagnostic evaluation.",
-        "Outside research, I build open-source developer tools, work on embedded/robotic simulations, and maintain self-hosted Linux infrastructure."
+        "I’m a first-year undergraduate in metallurgical engineering. I study information retrieval and machine learning independently, with a focus on how models find the right element on a webpage.",
+        "When several links on a page say “Details,” which one answers the user’s question? I’m interested in how models use nearby text, page layout and HTML structure to tell those links apart."
       ],
       "zh": [
-        "我目前以独立研究者身份开展机器学习与大语言模型方向研究，核心关注多模态网页理解、网页元素排序以及可控诊断评估。",
-        "科研之外，我持续维护开源工具软件，探索嵌入式与机器人视觉仿真，并自建维护 Linux 基础设施。"
+        "我是冶金工程专业的大一学生，课余独立学习和研究信息检索与机器学习，尤其关注模型如何在网页上找到用户需要的元素。",
+        "比如，一个页面上有好几个“查看详情”，模型怎么知道用户想点哪一个？我想弄清楚，周围的文字、页面布局和 HTML 结构分别能提供哪些线索。"
       ]
     },
     "links": [
-      { "id": "github", "label": "GitHub", "url": "https://github.com/shujing-CN" },
-      { "id": "scholar", "label": "Google Scholar", "url": "" },
-      { "id": "orcid", "label": "ORCID", "url": "" }
+      {
+        "id": "github",
+        "label": "GitHub",
+        "url": "https://github.com/shujing422"
+      }
     ]
   },
   "research": {
     "blindNotice": {
-      "enabled": true,
-      "en": "Selected manuscripts are currently under double-blind peer review. Titles, preprints, and linked repositories are withheld to preserve anonymity and will be published upon clearance.",
-      "zh": "部分研究手稿目前处于双盲同行评审阶段。为严格遵守匿名评审政策，暂不公开具体标题、预印本及实名代码仓库，解除匿名限制后将在此更新。"
+      "enabled": false,
+      "en": "",
+      "zh": ""
     },
     "interests": [
       {
         "title": {
-          "en": "Multimodal Webpage Understanding",
-          "zh": "多模态网页理解"
+          "en": "Web Element Ranking",
+          "zh": "网页元素排序"
         },
         "desc": {
-          "en": "Analyzing how visual layout, DOM structure, and textual semantics interact in complex web interfaces.",
-          "zh": "研究视觉布局、DOM 结构与文本语义在复杂网页界面中的交互与表征机制。"
+          "en": "How can a model rank links, buttons and text blocks by their relevance to a user’s question?",
+          "zh": "给定一个问题，如何按相关性对页面上的链接、按钮和文本块排序？"
         },
-        "tags": ["Multimodal", "Web Agents", "DOM + Vision"]
+        "tags": [
+          "Information Retrieval",
+          "Learning to Rank"
+        ]
       },
       {
         "title": {
-          "en": "Controlled Diagnostic Evaluation",
-          "zh": "可控诊断评估与消融分析"
+          "en": "Multimodal Fusion",
+          "zh": "多模态融合"
         },
         "desc": {
-          "en": "Isolating failure modes in dynamic fusion and webpage element ranking through rigorous ablation protocols.",
-          "zh": "通过严格可控的消融实验，定位动态融合与网页元素排序中的失效边界与根因。"
+          "en": "When text and visual cues disagree, when does it help to adjust their weights for each query?",
+          "zh": "当文字和视觉线索指向不同答案时，针对每个问题调整两者的权重，在什么情况下有效？"
         },
-        "tags": ["Ranking", "Failure Diagnosis", "Ablation"]
+        "tags": [
+          "Text",
+          "Vision",
+          "DOM"
+        ]
       },
       {
         "title": {
-          "en": "LLM Systems & Tooling",
-          "zh": "大模型系统与工程工具"
+          "en": "Ablation Studies",
+          "zh": "消融实验"
         },
         "desc": {
-          "en": "Building reproducible evaluation harnesses and practical developer workflows around modern LLMs.",
-          "zh": "围绕现代大语言模型构建可复现评测流程与高可靠性的开源工程工具。"
+          "en": "How much of a ranking difference comes from the component being tested, and how much comes from initialization or training?",
+          "zh": "两个模型的排序表现有差异，多少来自被比较的模块，多少来自初始化或训练过程？"
         },
-        "tags": ["LLM", "Evaluation", "Reproducibility"]
-      }
-    ],
-    "publications": [
-      {
-        "visible": false,
-        "year": "2027",
-        "venue": "Venue Name",
-        "title": "Replace with paper title only after double-blind clearance",
-        "authors": "Ziquan Qiao",
-        "note": {
-          "en": "Solo-authored manuscript",
-          "zh": "独立作者论文"
-        },
-        "links": [
-          { "label": "PDF", "url": "" },
-          { "label": "Code", "url": "" }
+        "tags": [
+          "Evaluation",
+          "Experimental Design"
         ]
       }
-    ]
+    ],
+    "publications": []
   },
   "projects": [
     {
       "year": "2026",
-      "category": "Open Source",
+      "category": "Graphics",
       "title": {
-        "en": "Multi-Provider Email Client",
-        "zh": "开源多服务商邮件工具"
+        "en": "Track Generator for Rhino 8",
+        "zh": "Rhino 8 手绘赛道生成器"
       },
       "summary": {
-        "en": "Open-source software designed to unify authentication, sync, and message management across heterogeneous email providers.",
-        "zh": "面向多服务商协议差异的开源邮件软件，统一认证、同步与日常消息管理工作流。"
+        "en": "Draw a path or import a line drawing to build a track with curbs and terrain in Rhino. The tool can then create an Unreal Engine 5 first-person project and import the track as a playable map.",
+        "zh": "在 Rhino 中手绘路线或导入线稿，工具会平滑路径，生成跑道、路肩和地形，再创建 Unreal Engine 5 第一人称项目并导入地图。"
       },
-      "tech": ["Python", "GitHub", "Open Source"],
+      "tech": [
+        "Python",
+        "Pillow",
+        "Rhino 8",
+        "Unreal Engine 5"
+      ],
       "links": [
-        { "label": "GitHub", "url": "https://github.com/shujing-CN" }
+        {
+          "label": "GitHub",
+          "url": "https://github.com/shujing422/track-generator"
+        }
       ]
     },
     {
       "year": "2026",
-      "category": "Systems",
+      "category": "Web",
       "title": {
-        "en": "Self-Hosted Linux & Tunnel Architecture",
-        "zh": "自托管 Linux 与边缘隧道架构"
+        "en": "Bilingual Academic Homepage",
+        "zh": "中英双语学术主页"
       },
       "summary": {
-        "en": "Containerized Ubuntu Server LTS homelab with Nginx reverse proxying, IPv6/BGP lab experiments, and Cloudflare Tunnel ingress.",
-        "zh": "基于 Ubuntu Server LTS、Docker、Nginx 与 Cloudflare Tunnel 的容器化自托管架构及网络实验环境。"
+        "en": "Both language versions of this site read from one JSON file. The same data is available through a profile API on Cloudflare Workers and Pages.",
+        "zh": "本站的中英文页面共用一份 JSON 数据。网页和个人资料 API 读取同一份内容，支持部署到 Cloudflare Workers 和 Pages。"
       },
-      "tech": ["Linux", "Docker", "Nginx", "Cloudflare Tunnel"],
-      "links": []
+      "tech": [
+        "JavaScript",
+        "JSON",
+        "Cloudflare Workers",
+        "Cloudflare Pages"
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/shujing422/home"
+        }
+      ]
     }
   ],
   "news": [
     {
       "date": "2026-12",
       "text": {
-        "en": "Launched the modular academic homepage at qzq.ac backed by a decoupled JSON schema.",
-        "zh": "上线基于数据与界面解耦架构的个人学术主页 qzq.ac。"
-      }
-    },
-    {
-      "date": "2026-11",
-      "text": {
-        "en": "Completed an automated generative image pipeline on local multi-core Linux compute.",
-        "zh": "在本地多核 Linux 环境中完成自动化图像编辑与生成流水线搭建。"
-      }
-    },
-    {
-      "date": "2026-08",
-      "text": {
-        "en": "Registered qzq.ac and consolidated academic correspondence under i@qzq.ac.",
-        "zh": "启用独立学术域名 qzq.ac 与自定义域名邮箱 i@qzq.ac。"
+        "en": "Published the source code for my bilingual homepage on GitHub.",
+        "zh": "在 GitHub 上公开了中英双语个人主页的源码。"
       }
     }
   ],
@@ -161,19 +161,19 @@
     {
       "year": "High School",
       "title": {
-        "en": "CSP-S Provincial Second Prize",
-        "zh": "CCF CSP-S 省级二等奖"
+        "en": "CSP-S, Second Prize",
+        "zh": "CSP-S 提高级二等奖"
       },
       "note": {
-        "en": "China Computer Federation Informatics Olympiad",
-        "zh": "中国计算机学会信息学竞赛"
+        "en": "CCF Certified Software Professional, Senior Division, Round 2",
+        "zh": "CCF 非专业级软件能力认证提高级第二轮"
       }
     },
     {
       "year": "High School",
       "title": {
-        "en": "NOIP Provincial Third Prize",
-        "zh": "CCF NOIP 省级三等奖"
+        "en": "NOIP, Third Prize",
+        "zh": "NOIP 三等奖"
       },
       "note": {
         "en": "National Olympiad in Informatics in Provinces",
@@ -183,23 +183,44 @@
   ],
   "skills": [
     {
-      "group": { "en": "Languages", "zh": "编程语言" },
-      "items": ["Python", "C / C++", "Bash", "LaTeX"]
+      "group": {
+        "en": "Programming",
+        "zh": "编程"
+      },
+      "items": [
+        "Python",
+        "C/C++",
+        "JavaScript"
+      ]
     },
     {
-      "group": { "en": "Research & AI", "zh": "科研与 AI 栈" },
-      "items": ["PyTorch", "Multimodal Evaluation", "Git / GitHub", "Reproducible Pipelines"]
+      "group": {
+        "en": "Research tools",
+        "zh": "科研工具"
+      },
+      "items": [
+        "PyTorch",
+        "LaTeX"
+      ]
     },
     {
-      "group": { "en": "Systems & Infra", "zh": "系统与基础设施" },
-      "items": ["Ubuntu Server LTS", "Docker / Compose", "Nginx", "Cloudflare Pages & Tunnel", "ArduPilot SITL / Gazebo"]
+      "group": {
+        "en": "Development tools",
+        "zh": "开发环境与工具"
+      },
+      "items": [
+        "Linux",
+        "Git",
+        "Rhino 8",
+        "Unreal Engine 5"
+      ]
     }
   ],
   "cv": {
     "updated": "December 2026",
     "summary": {
-      "en": "Full academic CV including formal education record, research directions, open-source software, and competition awards is maintained in LaTeX and served directly as a PDF.",
-      "zh": "包含完整教育背景、研究方向、开源项目与竞赛经历的英文学术简历由 LaTeX 统一维护，可直接下载最新 PDF 版本。"
+      "en": "To request my CV, email me at i@qzq.ac. The button below opens your email app.",
+      "zh": "如需简历，请联系 i@qzq.ac。点击下方按钮可打开邮件客户端。"
     }
   }
 }
