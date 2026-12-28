@@ -5,15 +5,15 @@
     "cvUrl": "./cv.pdf"
   },
   "profile": {
-    "monogram": "JS",
+    "monogram": "ZQ",
     "avatar": "",
     "name": {
-      "en": "Jing Shu",
+      "en": "Ziquan Qiao",
       "zh": "乔子权"
     },
     "alias": {
-      "en": "Ziquan Qiao · 乔子权",
-      "zh": "Jing Shu · Ziquan Qiao"
+      "en": "乔子权",
+      "zh": "Ziquan Qiao"
     },
     "affiliation": {
       "en": "Independent Researcher",
@@ -91,7 +91,7 @@
         "year": "2027",
         "venue": "Venue Name",
         "title": "Replace with paper title only after double-blind clearance",
-        "authors": "Jing Shu",
+        "authors": "Ziquan Qiao",
         "note": {
           "en": "Solo-authored manuscript",
           "zh": "独立作者论文"
