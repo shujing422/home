@@ -1,0 +1,234 @@
+{
+  "meta": {
+    "domain": "qzq.ac",
+    "lastUpdated": "2026-12",
+    "cvUrl": "./cv.pdf"
+  },
+  "profile": {
+    "monogram": "JS",
+    "avatar": "",
+    "name": {
+      "en": "Jing Shu",
+      "zh": "乔子权"
+    },
+    "alias": {
+      "en": "Ziquan Qiao · 乔子权",
+      "zh": "Jing Shu · Ziquan Qiao"
+    },
+    "affiliation": {
+      "en": "Independent Researcher",
+      "zh": "独立研究者 (Independent Researcher)"
+    },
+    "status": {
+      "en": "Open to Summer 2027 Research Internships",
+      "zh": "开放 2027 暑期科研实习 / 访问机会"
+    },
+    "email": {
+      "user": "i",
+      "domain": "qzq.ac"
+    },
+    "bio": {
+      "en": [
+        "I conduct independent research in machine learning and large language models, focusing on multimodal webpage understanding, webpage element ranking, and controlled diagnostic evaluation.",
+        "Outside research, I build open-source developer tools, work on embedded/robotic simulations, and maintain self-hosted Linux infrastructure."
+      ],
+      "zh": [
+        "我目前以独立研究者身份开展机器学习与大语言模型方向研究，核心关注多模态网页理解、网页元素排序以及可控诊断评估。",
+        "科研之外，我持续维护开源工具软件，探索嵌入式与机器人视觉仿真，并自建维护 Linux 基础设施。"
+      ]
+    },
+    "links": [
+      { "id": "github", "label": "GitHub", "url": "https://github.com/shujing-CN" },
+      { "id": "blog", "label": "Blog (zh)", "url": "https://blog.qzq.asia" },
+      { "id": "scholar", "label": "Google Scholar", "url": "" },
+      { "id": "orcid", "label": "ORCID", "url": "" }
+    ]
+  },
+  "research": {
+    "blindNotice": {
+      "enabled": true,
+      "en": "Selected manuscripts are currently under double-blind peer review. Titles, preprints, and linked repositories are withheld to preserve anonymity and will be published upon clearance.",
+      "zh": "部分研究手稿目前处于双盲同行评审阶段。为严格遵守匿名评审政策，暂不公开具体标题、预印本及实名代码仓库，解除匿名限制后将在此更新。"
+    },
+    "interests": [
+      {
+        "title": {
+          "en": "Multimodal Webpage Understanding",
+          "zh": "多模态网页理解"
+        },
+        "desc": {
+          "en": "Analyzing how visual layout, DOM structure, and textual semantics interact in complex web interfaces.",
+          "zh": "研究视觉布局、DOM 结构与文本语义在复杂网页界面中的交互与表征机制。"
+        },
+        "tags": ["Multimodal", "Web Agents", "DOM + Vision"]
+      },
+      {
+        "title": {
+          "en": "Controlled Diagnostic Evaluation",
+          "zh": "可控诊断评估与消融分析"
+        },
+        "desc": {
+          "en": "Isolating failure modes in dynamic fusion and webpage element ranking through rigorous ablation protocols.",
+          "zh": "通过严格可控的消融实验，定位动态融合与网页元素排序中的失效边界与根因。"
+        },
+        "tags": ["Ranking", "Failure Diagnosis", "Ablation"]
+      },
+      {
+        "title": {
+          "en": "LLM Systems & Tooling",
+          "zh": "大模型系统与工程工具"
+        },
+        "desc": {
+          "en": "Building reproducible evaluation harnesses and practical developer workflows around modern LLMs.",
+          "zh": "围绕现代大语言模型构建可复现评测流程与高可靠性的开源工程工具。"
+        },
+        "tags": ["LLM", "Evaluation", "Reproducibility"]
+      }
+    ],
+    "publications": [
+      {
+        "visible": false,
+        "year": "2027",
+        "venue": "Venue Name",
+        "title": "Replace with paper title only after double-blind clearance",
+        "authors": "Jing Shu",
+        "note": {
+          "en": "Solo-authored manuscript",
+          "zh": "独立作者论文"
+        },
+        "links": [
+          { "label": "PDF", "url": "" },
+          { "label": "Code", "url": "" }
+        ]
+      }
+    ]
+  },
+  "projects": [
+    {
+      "year": "2026",
+      "category": "Open Source",
+      "title": {
+        "en": "Multi-Provider Email Client",
+        "zh": "开源多服务商邮件工具"
+      },
+      "summary": {
+        "en": "Open-source software designed to unify authentication, sync, and message management across heterogeneous email providers.",
+        "zh": "面向多服务商协议差异的开源邮件软件，统一认证、同步与日常消息管理工作流。"
+      },
+      "tech": ["Python", "GitHub", "Open Source"],
+      "links": [
+        { "label": "GitHub", "url": "https://github.com/shujing-CN" }
+      ]
+    },
+    {
+      "year": "2026",
+      "category": "AI & Robotics",
+      "title": {
+        "en": "Vision-Guided Payload Drop Simulation",
+        "zh": "无人机视觉识别与投放仿真"
+      },
+      "summary": {
+        "en": "Closed-loop target detection and autonomous payload-drop flight control simulation built on ArduPilot SITL and Gazebo.",
+        "zh": "基于 ArduPilot SITL 与 Gazebo 搭建的目标视觉识别及自主载荷投放闭环飞控仿真系统。"
+      },
+      "tech": ["Computer Vision", "ArduPilot SITL", "Gazebo", "C++/Python"],
+      "links": []
+    },
+    {
+      "year": "2026",
+      "category": "AI & Robotics",
+      "title": {
+        "en": "Automated Character Skin Synthesis Pipeline",
+        "zh": "自动化双层皮肤生成管线"
+      },
+      "summary": {
+        "en": "End-to-end batch processing pipeline integrating Qwen-Image-Edit and MCSC V4 to synthesize 128x128 dual-layer skins.",
+        "zh": "集成 Qwen-Image-Edit 与 MCSC V4 的自动化批处理流水线，实现 128x128 双层角色皮肤合成。"
+      },
+      "tech": ["Python", "Diffusion Editing", "Batch Pipeline"],
+      "links": []
+    },
+    {
+      "year": "2026",
+      "category": "Systems",
+      "title": {
+        "en": "Self-Hosted Linux & Tunnel Architecture",
+        "zh": "自托管 Linux 与边缘隧道架构"
+      },
+      "summary": {
+        "en": "Containerized Ubuntu Server LTS homelab with Nginx reverse proxying, IPv6/BGP lab experiments, and Cloudflare Tunnel ingress.",
+        "zh": "基于 Ubuntu Server LTS、Docker、Nginx 与 Cloudflare Tunnel 的容器化自托管架构及网络实验环境。"
+      },
+      "tech": ["Linux", "Docker", "Nginx", "Cloudflare Tunnel"],
+      "links": []
+    }
+  ],
+  "news": [
+    {
+      "date": "2026-12",
+      "text": {
+        "en": "Launched the modular academic homepage at qzq.ac backed by a decoupled JSON schema.",
+        "zh": "上线基于数据与界面解耦架构的个人学术主页 qzq.ac。"
+      }
+    },
+    {
+      "date": "2026-11",
+      "text": {
+        "en": "Completed an automated generative image pipeline on local multi-core Linux compute.",
+        "zh": "在本地多核 Linux 环境中完成自动化图像编辑与生成流水线搭建。"
+      }
+    },
+    {
+      "date": "2026-08",
+      "text": {
+        "en": "Registered qzq.ac and consolidated academic correspondence under i@qzq.ac.",
+        "zh": "启用独立学术域名 qzq.ac 与自定义域名邮箱 i@qzq.ac。"
+      }
+    }
+  ],
+  "honors": [
+    {
+      "year": "High School",
+      "title": {
+        "en": "CSP-S Provincial Second Prize",
+        "zh": "CCF CSP-S 省级二等奖"
+      },
+      "note": {
+        "en": "China Computer Federation Informatics Olympiad",
+        "zh": "中国计算机学会信息学竞赛"
+      }
+    },
+    {
+      "year": "High School",
+      "title": {
+        "en": "NOIP Provincial Third Prize",
+        "zh": "CCF NOIP 省级三等奖"
+      },
+      "note": {
+        "en": "National Olympiad in Informatics in Provinces",
+        "zh": "全国青少年信息学奥林匹克联赛"
+      }
+    }
+  ],
+  "skills": [
+    {
+      "group": { "en": "Languages", "zh": "编程语言" },
+      "items": ["Python", "C / C++", "Bash", "LaTeX"]
+    },
+    {
+      "group": { "en": "Research & AI", "zh": "科研与 AI 栈" },
+      "items": ["PyTorch", "Multimodal Evaluation", "Git / GitHub", "Reproducible Pipelines"]
+    },
+    {
+      "group": { "en": "Systems & Infra", "zh": "系统与基础设施" },
+      "items": ["Ubuntu Server LTS", "Docker / Compose", "Nginx", "Cloudflare Pages & Tunnel", "ArduPilot SITL / Gazebo"]
+    }
+  ],
+  "cv": {
+    "updated": "December 2026",
+    "summary": {
+      "en": "Full academic CV including formal education record, research directions, open-source software, and competition awards is maintained in LaTeX and served directly as a PDF.",
+      "zh": "包含完整教育背景、研究方向、开源项目与竞赛经历的英文学术简历由 LaTeX 统一维护，可直接下载最新 PDF 版本。"
+    }
+  }
+}

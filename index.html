@@ -1,0 +1,1106 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jing Shu · Academic Homepage</title>
+  <meta name="description" content="Independent Researcher in Machine Learning, LLMs, and Multimodal Webpage Understanding." />
+  <meta property="og:title" content="Jing Shu (Ziquan Qiao) — Academic Homepage" />
+  <meta property="og:description" content="Machine Learning, LLMs, and Multimodal Webpage Understanding." />
+  <meta property="og:type" content="website" />
+  <style>
+    /* =====================================================================
+       6-System Harmonized Design Tokens
+       - Fluent 2: 4px base spatial scale (--s-1 .. --s-16)
+       - IBM Carbon: 2px hairline & tabular data tokens (--s-05, mono)
+       - Atlassian DS: global section rhythm & semantic lozenges
+       - Material Design 3: tonal surface elevation (--surface-0 .. 2)
+       - Apple HIG: typography clarity, frosted nav, restrained motion
+       - Ant Design: 24-column responsive CSS grid
+    ===================================================================== */
+    :root {
+      --s-05: 2px;
+      --s-1: 4px;
+      --s-2: 8px;
+      --s-3: 12px;
+      --s-4: 16px;
+      --s-5: 20px;
+      --s-6: 24px;
+      --s-8: 32px;
+      --s-10: 40px;
+      --s-12: 48px;
+      --s-16: 64px;
+
+      --space-section: var(--s-12);
+      --radius-sm: 6px;
+      --radius-md: 12px;
+      --radius-pill: 999px;
+      --max-w: 1160px;
+
+      --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", "IBM Plex Sans", "Noto Sans SC", system-ui, sans-serif;
+      --font-mono: "SF Mono", "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+      --surface-0: #ffffff;
+      --surface-1: #f7f8fa;
+      --surface-2: #eef1f5;
+      --nav-bg: rgba(255, 255, 255, 0.82);
+
+      --text-primary: #111418;
+      --text-secondary: #4a5568;
+      --text-muted: #6b7280;
+
+      --border-subtle: #e4e7ec;
+      --border-strong: #cbd2d9;
+
+      --accent: #0f62fe;         /* Carbon / Fluent precision blue */
+      --accent-soft: #edf5ff;
+      --accent-text: #0043ce;
+
+      --status-bg: #e7f6ec;
+      --status-text: #0f5132;
+      --warn-bg: #fff8eb;
+      --warn-border: #f3d19e;
+      --warn-text: #7c4a03;
+    }
+
+    [data-theme="dark"] {
+      --surface-0: #0d1015;
+      --surface-1: #141922;
+      --surface-2: #1c2330;
+      --nav-bg: rgba(13, 16, 21, 0.82);
+
+      --text-primary: #f2f4f8;
+      --text-secondary: #b6c0cf;
+      --text-muted: #8a95a6;
+
+      --border-subtle: #242c3a;
+      --border-strong: #374357;
+
+      --accent: #6ea8fe;
+      --accent-soft: rgba(110, 168, 254, 0.14);
+      --accent-text: #9ec5fe;
+
+      --status-bg: rgba(34, 197, 94, 0.14);
+      --status-text: #86efac;
+      --warn-bg: rgba(245, 158, 11, 0.12);
+      --warn-border: rgba(245, 158, 11, 0.35);
+      --warn-text: #fcd34d;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      font-size: 15px;
+      line-height: 1.65;
+      color: var(--text-primary);
+      background: var(--surface-0);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: var(--accent-text); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* Apple HIG Frosted Sticky Header */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--nav-bg);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .topbar-inner {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: var(--s-3) var(--s-6);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--s-4);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: var(--s-3);
+      font-weight: 600;
+      font-size: 15px;
+      color: var(--text-primary);
+    }
+    .brand-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+    .brand-domain {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--text-muted);
+      font-weight: 400;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: var(--s-5);
+      font-size: 14px;
+    }
+    .nav-links a, .nav-links button.nav-tab {
+      background: none;
+      border: 0;
+      padding: var(--s-1) 0;
+      font: inherit;
+      color: var(--text-secondary);
+      cursor: pointer;
+    }
+    .nav-links a:hover, .nav-links button.nav-tab:hover, .nav-links button.nav-tab[aria-current="page"] {
+      color: var(--text-primary);
+      text-decoration: none;
+    }
+    .nav-links button.nav-tab[aria-current="page"] {
+      font-weight: 600;
+      box-shadow: inset 0 -2px 0 var(--accent);
+    }
+
+    .controls {
+      display: flex;
+      align-items: center;
+      gap: var(--s-2);
+    }
+
+    .ctrl-btn {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      padding: 5px 10px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-subtle);
+      background: var(--surface-1);
+      color: var(--text-secondary);
+      cursor: pointer;
+      transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    }
+    .ctrl-btn:hover, .ctrl-btn[aria-pressed="true"] {
+      border-color: var(--accent);
+      color: var(--accent-text);
+      background: var(--accent-soft);
+    }
+
+    /* Ant Design 24-Column Layout Container */
+    .shell {
+      position: relative;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: var(--s-10) var(--s-6) var(--s-16);
+    }
+
+    .grid-24 {
+      display: grid;
+      grid-template-columns: repeat(24, minmax(0, 1fr));
+      column-gap: var(--s-4);
+      row-gap: var(--s-8);
+    }
+
+    /* Live 24-Col Grid Inspector Overlay */
+    .grid-overlay {
+      pointer-events: none;
+      position: fixed;
+      inset: 0;
+      z-index: 30;
+      display: none;
+      justify-content: center;
+    }
+    body.show-grid .grid-overlay { display: flex; }
+    .grid-overlay-inner {
+      width: 100%;
+      max-width: var(--max-w);
+      padding: 0 var(--s-6);
+      display: grid;
+      grid-template-columns: repeat(24, minmax(0, 1fr));
+      column-gap: var(--s-4);
+    }
+    .grid-col-bar {
+      background: rgba(15, 98, 254, 0.07);
+      border-inline: 1px dashed rgba(15, 98, 254, 0.18);
+      height: 100vh;
+    }
+
+    /* Left Profile Rail (Cols 1-7) */
+    .rail {
+      grid-column: 1 / span 7;
+    }
+    .rail-sticky {
+      position: sticky;
+      top: 84px;
+      display: flex;
+      flex-direction: column;
+      gap: var(--s-5);
+    }
+
+    .avatar-wrap {
+      width: 84px;
+      height: 84px;
+      border-radius: 20px;
+      background: var(--surface-2);
+      border: 1px solid var(--border-subtle);
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+      font-family: var(--font-mono);
+      font-size: 26px;
+      font-weight: 600;
+      letter-spacing: -0.04em;
+      color: var(--text-primary);
+    }
+    .avatar-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .profile-name {
+      margin: 0;
+      font-size: 28px;
+      line-height: 1.2;
+      letter-spacing: -0.025em;
+      font-weight: 650;
+    }
+    .profile-alias {
+      margin: var(--s-1) 0 0;
+      font-size: 13px;
+      color: var(--text-muted);
+      font-family: var(--font-mono);
+    }
+    .profile-affil {
+      margin: var(--s-2) 0 0;
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--text-secondary);
+    }
+
+    /* Atlassian Semantic Lozenge */
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--s-2);
+      width: fit-content;
+      padding: var(--s-1) var(--s-3);
+      border-radius: var(--radius-pill);
+      background: var(--status-bg);
+      color: var(--status-text);
+      font-size: 12px;
+      font-weight: 500;
+      line-height: 1.4;
+    }
+    .status-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: currentColor;
+      flex-shrink: 0;
+    }
+
+    .action-stack {
+      display: flex;
+      flex-direction: column;
+      gap: var(--s-2);
+    }
+
+    .btn-primary, .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--s-2);
+      padding: 9px 14px;
+      border-radius: var(--radius-sm);
+      font-size: 13.5px;
+      font-weight: 500;
+      cursor: pointer;
+      border: 1px solid transparent;
+      text-decoration: none;
+    }
+    .btn-primary {
+      background: var(--text-primary);
+      color: var(--surface-0);
+    }
+    .btn-primary:hover { opacity: 0.9; text-decoration: none; }
+    .btn-secondary {
+      background: var(--surface-1);
+      color: var(--text-primary);
+      border-color: var(--border-subtle);
+    }
+    .btn-secondary:hover {
+      border-color: var(--border-strong);
+      background: var(--surface-2);
+      text-decoration: none;
+    }
+
+    .ext-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--s-2);
+    }
+    .ext-chip {
+      font-size: 12.5px;
+      padding: 4px 10px;
+      border-radius: var(--radius-sm);
+      background: var(--surface-1);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-secondary);
+    }
+    .ext-chip:hover {
+      border-color: var(--accent);
+      color: var(--accent-text);
+      text-decoration: none;
+    }
+
+    /* Main Content Stream (Cols 9-24) */
+    .main {
+      grid-column: 9 / span 16;
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-section);
+    }
+
+    .section {
+      scroll-margin-top: 84px;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: var(--s-4);
+      padding-bottom: var(--s-3);
+      margin-bottom: var(--s-5);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+    .section-title {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 600;
+      letter-spacing: -0.015em;
+    }
+    .section-kicker {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-muted);
+    }
+
+    .bio-copy p {
+      margin: 0 0 var(--s-4);
+      max-width: 68ch;
+      color: var(--text-secondary);
+      font-size: 15.5px;
+    }
+    .bio-copy p:last-child { margin-bottom: 0; }
+
+    /* Callout for Double-Blind Compliance */
+    .blind-banner {
+      padding: var(--s-4);
+      border-radius: var(--radius-md);
+      background: var(--warn-bg);
+      border: 1px solid var(--warn-border);
+      color: var(--warn-text);
+      font-size: 13.5px;
+      margin-bottom: var(--s-5);
+    }
+    .blind-banner strong {
+      display: block;
+      font-size: 12px;
+      font-family: var(--font-mono);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: var(--s-1);
+    }
+
+    /* Cards & Sub-grids */
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--s-4);
+    }
+    .card {
+      padding: var(--s-5);
+      border-radius: var(--radius-md);
+      background: var(--surface-1);
+      border: 1px solid var(--border-subtle);
+      display: flex;
+      flex-direction: column;
+      gap: var(--s-3);
+      transition: border-color 0.15s ease;
+    }
+    .card:hover { border-color: var(--border-strong); }
+    .card-top {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: var(--s-2);
+    }
+    .card-title {
+      margin: 0;
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+    .card-meta {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      color: var(--text-muted);
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+    .card-desc {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--text-secondary);
+      flex: 1;
+    }
+
+    .tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .tag {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      padding: 2px 8px;
+      border-radius: var(--radius-sm);
+      background: var(--surface-2);
+      color: var(--text-secondary);
+    }
+
+    /* M3 Filter Chips */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--s-2);
+      margin-bottom: var(--s-4);
+    }
+    .filter-chip {
+      font-size: 12.5px;
+      padding: 5px 12px;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--border-subtle);
+      background: var(--surface-0);
+      color: var(--text-secondary);
+      cursor: pointer;
+    }
+    .filter-chip[aria-pressed="true"] {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent-text);
+      font-weight: 500;
+    }
+
+    /* IBM Carbon Dense Tabular Lists (News, Honors, Skills, Pubs) */
+    .dense-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      border-top: 1px solid var(--border-subtle);
+    }
+    .dense-item {
+      display: grid;
+      grid-template-columns: 96px minmax(0, 1fr);
+      gap: var(--s-4);
+      padding: var(--s-3) 0;
+      border-bottom: 1px solid var(--border-subtle);
+      font-size: 14px;
+    }
+    .dense-key {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--text-muted);
+      font-variant-numeric: tabular-nums;
+      padding-top: 2px;
+    }
+    .dense-val {
+      color: var(--text-secondary);
+    }
+    .dense-val strong { color: var(--text-primary); font-weight: 600; }
+
+    /* Spec View (Full Width) */
+    .spec-view { display: none; }
+    .spec-view.active { display: block; }
+    .home-view.hidden { display: none; }
+
+    .spec-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: var(--s-4);
+      margin-top: var(--s-6);
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 60;
+      background: rgba(0, 0, 0, 0.5);
+      display: none;
+      place-items: center;
+      padding: var(--s-6);
+    }
+    .modal-backdrop.open { display: grid; }
+    .modal-panel {
+      width: 100%;
+      max-width: 640px;
+      background: var(--surface-0);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: var(--s-6);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+    }
+    .modal-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: var(--s-4);
+    }
+
+    /* Error notice for local file:// CORS */
+    .load-error {
+      display: none;
+      padding: var(--s-5);
+      border-radius: var(--radius-md);
+      border: 1px solid var(--warn-border);
+      background: var(--warn-bg);
+      color: var(--warn-text);
+      margin-bottom: var(--s-6);
+      font-size: 14px;
+    }
+    .load-error code {
+      font-family: var(--font-mono);
+      background: rgba(0, 0, 0, 0.08);
+      padding: 2px 6px;
+      border-radius: 4px;
+    }
+
+    footer {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: var(--s-6);
+      border-top: 1px solid var(--border-subtle);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: var(--s-3);
+      font-size: 12.5px;
+      color: var(--text-muted);
+      font-family: var(--font-mono);
+    }
+
+    /* Material Design 3 Responsive Breakpoints */
+    @media (max-width: 960px) {
+      .rail, .main { grid-column: 1 / -1; }
+      .rail-sticky { position: static; }
+      .spec-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 640px) {
+      .topbar-inner { padding: var(--s-3) var(--s-4); }
+      .nav-links { display: none; }
+      .shell { padding: var(--s-6) var(--s-4) var(--s-12); }
+      .card-grid, .spec-grid { grid-template-columns: 1fr; }
+      .dense-item { grid-template-columns: 1fr; gap: var(--s-1); }
+    }
+  </style>
+</head>
+<body>
+  <!-- 24-Column Grid Inspector Overlay -->
+  <div class="grid-overlay" aria-hidden="true">
+    <div class="grid-overlay-inner" id="gridOverlayCols"></div>
+  </div>
+
+  <!-- Top Navigation -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-dot"></span>
+        <span id="navBrandName">Jing Shu</span>
+        <span class="brand-domain" id="navDomain">qzq.ac</span>
+      </div>
+
+      <nav class="nav-links" aria-label="Primary">
+        <button class="nav-tab" id="tabHome" aria-current="page" data-view="home">Home</button>
+        <a href="#research" class="anchor-link">Research</a>
+        <a href="#projects" class="anchor-link">Projects</a>
+        <a href="#news" class="anchor-link">News</a>
+        <button class="nav-tab" id="tabSpec" data-view="spec">Design Spec</button>
+      </nav>
+
+      <div class="controls">
+        <button class="ctrl-btn" id="btnLang" aria-label="Toggle language">中文</button>
+        <button class="ctrl-btn" id="btnTheme" aria-label="Toggle theme">Dark</button>
+        <button class="ctrl-btn" id="btnGrid" aria-pressed="false" aria-label="Toggle 24-column grid">Grid</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="shell">
+    <!-- Helpful warning if opened via file:// without a local HTTP server -->
+    <div class="load-error" id="loadError" role="alert">
+      <strong>Unable to fetch <code>./data.json</code></strong><br />
+      If you opened <code>index.html</code> directly via <code>file://</code>, browsers block local JSON requests for security.
+      Run <code>python -m http.server 8000</code> in this folder and visit <code>http://localhost:8000</code>, or deploy directly to Cloudflare Pages.
+    </div>
+
+    <!-- Main Homepage View -->
+    <div class="home-view" id="homeView">
+      <div class="grid-24">
+        <!-- Left Rail: Cols 1-7 -->
+        <aside class="rail">
+          <div class="rail-sticky">
+            <div class="avatar-wrap" id="avatarWrap">JS</div>
+
+            <div>
+              <h1 class="profile-name" id="profileName"></h1>
+              <p class="profile-alias" id="profileAlias"></p>
+              <p class="profile-affil" id="profileAffil"></p>
+            </div>
+
+            <div class="status-pill" id="profileStatus">
+              <span class="status-dot"></span>
+              <span id="profileStatusText"></span>
+            </div>
+
+            <div class="action-stack">
+              <button class="btn-primary" id="btnCopyEmail" type="button">
+                <span id="emailText"></span>
+                <span id="emailHint" style="font-family:var(--font-mono);font-size:11px;opacity:.8;">COPY</span>
+              </button>
+              <button class="btn-secondary" id="btnOpenCv" type="button">
+                <span id="cvBtnLabel">Curriculum Vitae (PDF)</span>
+                <span style="font-family:var(--font-mono);font-size:11px;">↗</span>
+              </button>
+            </div>
+
+            <div class="ext-links" id="extLinks"></div>
+          </div>
+        </aside>
+
+        <!-- Right Stream: Cols 9-24 -->
+        <main class="main">
+          <!-- About -->
+          <section class="section" id="about">
+            <div class="section-head">
+              <h2 class="section-title" data-i18n="about">About</h2>
+              <span class="section-kicker">01 / BIO</span>
+            </div>
+            <div class="bio-copy" id="bioCopy"></div>
+          </section>
+
+          <!-- Research -->
+          <section class="section" id="research">
+            <div class="section-head">
+              <h2 class="section-title" data-i18n="research">Research</h2>
+              <span class="section-kicker">02 / FOCUS</span>
+            </div>
+            <div class="blind-banner" id="blindBanner" style="display:none;"></div>
+            <div class="card-grid" id="interestsGrid"></div>
+            <div id="pubContainer" style="margin-top:var(--s-6);display:none;">
+              <h3 style="margin:0 0 var(--s-3);font-size:14px;color:var(--text-muted);font-family:var(--font-mono);" data-i18n="publications">PUBLICATIONS</h3>
+              <ul class="dense-list" id="pubList"></ul>
+            </div>
+          </section>
+
+          <!-- Projects -->
+          <section class="section" id="projects">
+            <div class="section-head">
+              <h2 class="section-title" data-i18n="projects">Selected Projects</h2>
+              <span class="section-kicker">03 / ENGINEERING</span>
+            </div>
+            <div class="filter-bar" id="projectFilters"></div>
+            <div class="card-grid" id="projectsGrid"></div>
+          </section>
+
+          <!-- News -->
+          <section class="section" id="news">
+            <div class="section-head">
+              <h2 class="section-title" data-i18n="news">News</h2>
+              <span class="section-kicker">04 / LOG</span>
+            </div>
+            <ul class="dense-list" id="newsList"></ul>
+          </section>
+
+          <!-- Honors & Skills -->
+          <section class="section" id="background">
+            <div class="section-head">
+              <h2 class="section-title" data-i18n="background">Honors & Technical Stack</h2>
+              <span class="section-kicker">05 / CREDENTIALS</span>
+            </div>
+            <ul class="dense-list" id="honorsList" style="margin-bottom:var(--s-6);"></ul>
+            <ul class="dense-list" id="skillsList"></ul>
+          </section>
+        </main>
+      </div>
+    </div>
+
+    <!-- Design System Specification View -->
+    <div class="spec-view" id="specView">
+      <div class="section-head">
+        <h2 class="section-title">6-System Architecture Spec</h2>
+        <span class="section-kicker">DATA-DRIVEN STATIC SHELL</span>
+      </div>
+      <p style="color:var(--text-secondary);max-width:72ch;margin:0;">
+        This homepage separates presentation (<code>index.html</code>) from content (<code>data.json</code>), while applying six design standards to keep academic content readable across 4K desktop displays and mobile viewports.
+      </p>
+      <div class="spec-grid">
+        <article class="card">
+          <h3 class="card-title">1. Apple HIG</h3>
+          <p class="card-desc">System font stack, frosted translucent sticky header, restrained color accents, and 68ch readable measure.</p>
+          <div class="tag-row"><span class="tag">Clarity</span><span class="tag">Deference</span></div>
+        </article>
+        <article class="card">
+          <h3 class="card-title">2. Material Design 3</h3>
+          <p class="card-desc">Three-step tonal surfaces (--surface-0 to 2), pill filter chips, and compact/medium/expanded layout breakpoints.</p>
+          <div class="tag-row"><span class="tag">Responsive</span><span class="tag">Tonal Elevation</span></div>
+        </article>
+        <article class="card">
+          <h3 class="card-title">3. Microsoft Fluent 2</h3>
+          <p class="card-desc">Strict 4px spatial rhythm (--s-1 to --s-16) governing component padding, gaps, and visual grouping.</p>
+          <div class="tag-row"><span class="tag">4px Scale</span><span class="tag">Consistency</span></div>
+        </article>
+        <article class="card">
+          <h3 class="card-title">4. IBM Carbon</h3>
+          <p class="card-desc">2px-64px structural scale, 1px hairline tables, monospace metadata, and tabular numerals for dates and records.</p>
+          <div class="tag-row"><span class="tag">Tabular Data</span><span class="tag">Density</span></div>
+        </article>
+        <article class="card">
+          <h3 class="card-title">5. Atlassian DS</h3>
+          <p class="card-desc">Unified global section spacing (--space-section) and semantic status lozenges for availability and review notices.</p>
+          <div class="tag-row"><span class="tag">Global Rhythm</span><span class="tag">Lozenges</span></div>
+        </article>
+        <article class="card">
+          <h3 class="card-title">6. Ant Design</h3>
+          <p class="card-desc">24-column CSS grid (7-col sticky profile rail + 1-col gutter + 16-col stream) with a live Grid overlay toggle.</p>
+          <div class="tag-row"><span class="tag">24-Col Grid</span><span class="tag">Inspector</span></div>
+        </article>
+      </div>
+    </div>
+  </div>
+
+  <!-- CV Modal -->
+  <div class="modal-backdrop" id="cvModal" role="dialog" aria-modal="true" aria-labelledby="cvModalTitle">
+    <div class="modal-panel">
+      <div class="modal-head">
+        <h3 id="cvModalTitle" style="margin:0;font-size:16px;">Curriculum Vitae</h3>
+        <button class="ctrl-btn" id="btnCloseCv" type="button">ESC</button>
+      </div>
+      <p id="cvModalSummary" style="color:var(--text-secondary);font-size:14px;margin:0 0 var(--s-4);"></p>
+      <p id="cvModalUpdated" style="font-family:var(--font-mono);font-size:12px;color:var(--text-muted);margin:0 0 var(--s-5);"></p>
+      <div style="display:flex;gap:var(--s-3);flex-wrap:wrap;">
+        <a class="btn-primary" id="cvDownloadLink" href="./cv.pdf" target="_blank" rel="noopener">Open / Download cv.pdf ↗</a>
+        <button class="btn-secondary" id="btnCloseCv2" type="button">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <span id="footerCopy">© 2026 Jing Shu</span>
+    <span id="footerMeta">Data source: data.json</span>
+  </footer>
+
+  <script>
+    const I18N = {
+      en: {
+        about: "About",
+        research: "Research",
+        publications: "SELECTED PUBLICATIONS",
+        projects: "Selected Projects",
+        news: "News",
+        background: "Honors & Technical Stack",
+        all: "All",
+        blindTitle: "Double-Blind Review Policy",
+        cvBtn: "Curriculum Vitae (PDF)",
+        copied: "COPIED",
+        copy: "COPY"
+      },
+      zh: {
+        about: "个人简介",
+        research: "研究方向",
+        publications: "论文与预印本",
+        projects: "代表性工程项目",
+        news: "近期动态",
+        background: "竞赛荣誉与技术栈",
+        all: "全部",
+        blindTitle: "双盲评审保密说明",
+        cvBtn: "学术简历 (CV.pdf)",
+        copied: "已复制",
+        copy: "复制"
+      }
+    };
+
+    const state = {
+      lang: localStorage.getItem("qzq_lang") || "en",
+      theme: localStorage.getItem("qzq_theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"),
+      category: "ALL",
+      view: "home",
+      data: null
+    };
+
+    function esc(str) {
+      return String(str ?? "")
+        .replace(/&/g, "&")
+        .replace(/</g, "<")
+        .replace(/>/g, ">")
+        .replace(/"/g, """)
+        .replace(/'/g, "'");
+    }
+
+    function tObj(val) {
+      if (val && typeof val === "object" && !Array.isArray(val)) {
+        return val[state.lang] || val.en || "";
+      }
+      return val || "";
+    }
+
+    function applyTheme() {
+      document.documentElement.setAttribute("data-theme", state.theme);
+      document.getElementById("btnTheme").textContent = state.theme === "dark" ? "Light" : "Dark";
+      localStorage.setItem("qzq_theme", state.theme);
+    }
+
+    function buildGridOverlay() {
+      const container = document.getElementById("gridOverlayCols");
+      container.innerHTML = Array.from({ length: 24 }, () => '<div class="grid-col-bar"></div>').join("");
+    }
+
+    function render() {
+      const d = state.data;
+      if (!d) return;
+      const dict = I18N[state.lang];
+      document.documentElement.lang = state.lang === "zh" ? "zh-CN" : "en";
+      document.getElementById("btnLang").textContent = state.lang === "en" ? "中文" : "EN";
+
+      // Static labels
+      document.querySelectorAll("[data-i18n]").forEach(el => {
+        const key = el.getAttribute("data-i18n");
+        if (dict[key]) el.textContent = dict[key];
+      });
+
+      // Brand & Profile
+      const nameText = tObj(d.profile.name);
+      document.title = `${d.profile.name.en} · ${d.meta.domain}`;
+      document.getElementById("navBrandName").textContent = nameText;
+      document.getElementById("navDomain").textContent = d.meta.domain;
+      document.getElementById("profileName").textContent = nameText;
+      document.getElementById("profileAlias").textContent = tObj(d.profile.alias);
+      document.getElementById("profileAffil").textContent = tObj(d.profile.affiliation);
+      document.getElementById("profileStatusText").textContent = tObj(d.profile.status);
+      document.getElementById("cvBtnLabel").textContent = dict.cvBtn;
+
+      const avatarWrap = document.getElementById("avatarWrap");
+      if (d.profile.avatar) {
+        avatarWrap.innerHTML = `<img src="${esc(d.profile.avatar)}" alt="${esc(nameText)}" />`;
+      } else {
+        avatarWrap.textContent = d.profile.monogram || "JS";
+      }
+
+      // Assembled Email
+      const emailAddr = `${d.profile.email.user}@${d.profile.email.domain}`;
+      document.getElementById("emailText").textContent = emailAddr;
+      document.getElementById("emailHint").textContent = dict.copy;
+
+      // External links (auto-skip empty URLs)
+      const activeLinks = (d.profile.links || []).filter(l => l.url && l.url.trim() !== "");
+      document.getElementById("extLinks").innerHTML = activeLinks
+        .map(l => `<a class="ext-chip" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)} ↗</a>`)
+        .join("");
+
+      // Bio
+      const paragraphs = d.profile.bio[state.lang] || d.profile.bio.en || [];
+      document.getElementById("bioCopy").innerHTML = paragraphs.map(p => `<p>${esc(p)}</p>`).join("");
+
+      // Research: Double-Blind Notice
+      const blind = d.research.blindNotice;
+      const blindEl = document.getElementById("blindBanner");
+      if (blind && blind.enabled) {
+        blindEl.style.display = "block";
+        blindEl.innerHTML = `<strong>${esc(dict.blindTitle)}</strong>${esc(tObj(blind))}`;
+      } else {
+        blindEl.style.display = "none";
+      }
+
+      // Research Interests
+      document.getElementById("interestsGrid").innerHTML = (d.research.interests || [])
+        .map(item => `
+          <article class="card">
+            <h3 class="card-title">${esc(tObj(item.title))}</h3>
+            <p class="card-desc">${esc(tObj(item.desc))}</p>
+            <div class="tag-row">${(item.tags || []).map(tag => `<span class="tag">${esc(tag)}</span>`).join("")}</div>
+          </article>
+        `).join("");
+
+      // Publications (only visible === true)
+      const visiblePubs = (d.research.publications || []).filter(p => p.visible === true);
+      const pubContainer = document.getElementById("pubContainer");
+      if (visiblePubs.length > 0) {
+        pubContainer.style.display = "block";
+        document.getElementById("pubList").innerHTML = visiblePubs.map(pub => {
+          const pubLinks = (pub.links || [])
+            .filter(l => l.url)
+            .map(l => `<a href="${esc(l.url)}" target="_blank" rel="noopener">[${esc(l.label)}]</a>`)
+            .join(" ");
+          return `
+            <li class="dense-item">
+              <span class="dense-key">${esc(pub.venue)} ${esc(pub.year)}</span>
+              <div class="dense-val">
+                <strong>${esc(pub.title)}</strong><br />
+                <span>${esc(pub.authors)} · ${esc(tObj(pub.note))}</span>
+                ${pubLinks ? `<div style="margin-top:4px;font-family:var(--font-mono);font-size:12px;">${pubLinks}</div>` : ""}
+              </div>
+            </li>
+          `;
+        }).join("");
+      } else {
+        pubContainer.style.display = "none";
+      }
+
+      // Projects + Dynamic Category Filters
+      const categories = ["ALL", ...new Set((d.projects || []).map(p => p.category))];
+      document.getElementById("projectFilters").innerHTML = categories.map(cat => `
+        <button class="filter-chip" type="button" data-cat="${esc(cat)}" aria-pressed="${state.category === cat}">
+          ${esc(cat === "ALL" ? dict.all : cat)}
+        </button>
+      `).join("");
+
+      const filteredProjects = state.category === "ALL"
+        ? d.projects
+        : d.projects.filter(p => p.category === state.category);
+
+      document.getElementById("projectsGrid").innerHTML = filteredProjects.map(p => {
+        const pLinks = (p.links || [])
+          .filter(l => l.url)
+          .map(l => `<a href="${esc(l.url)}" target="_blank" rel="noopener" style="font-size:12.5px;font-family:var(--font-mono);">${esc(l.label)} ↗</a>`)
+          .join(" ");
+        return `
+          <article class="card">
+            <div class="card-top">
+              <h3 class="card-title">${esc(tObj(p.title))}</h3>
+              <span class="card-meta">${esc(p.year)}</span>
+            </div>
+            <p class="card-desc">${esc(tObj(p.summary))}</p>
+            <div class="tag-row">${(p.tech || []).map(tag => `<span class="tag">${esc(tag)}</span>`).join("")}</div>
+            ${pLinks ? `<div style="padding-top:4px;">${pLinks}</div>` : ""}
+          </article>
+        `;
+      }).join("");
+
+      // News
+      document.getElementById("newsList").innerHTML = (d.news || []).map(n => `
+        <li class="dense-item">
+          <span class="dense-key">${esc(n.date)}</span>
+          <div class="dense-val">${esc(tObj(n.text))}</div>
+        </li>
+      `).join("");
+
+      // Honors
+      document.getElementById("honorsList").innerHTML = (d.honors || []).map(h => `
+        <li class="dense-item">
+          <span class="dense-key">${esc(h.year)}</span>
+          <div class="dense-val"><strong>${esc(tObj(h.title))}</strong> — ${esc(tObj(h.note))}</div>
+        </li>
+      `).join("");
+
+      // Skills
+      document.getElementById("skillsList").innerHTML = (d.skills || []).map(s => `
+        <li class="dense-item">
+          <span class="dense-key">${esc(tObj(s.group))}</span>
+          <div class="dense-val">${esc((s.items || []).join(" · "))}</div>
+        </li>
+      `).join("");
+
+      // CV Modal & Footer
+      document.getElementById("cvModalSummary").textContent = tObj(d.cv.summary);
+      document.getElementById("cvModalUpdated").textContent = `Updated: ${d.cv.updated}`;
+      document.getElementById("cvDownloadLink").href = d.meta.cvUrl || "./cv.pdf";
+      document.getElementById("footerCopy").textContent = `© ${new Date().getFullYear()} ${d.profile.name.en} · ${d.meta.domain}`;
+      document.getElementById("footerMeta").textContent = `Updated ${d.meta.lastUpdated} · Powered by data.json`;
+    }
+
+    function setView(view) {
+      state.view = view;
+      document.getElementById("homeView").classList.toggle("hidden", view !== "home");
+      document.getElementById("specView").classList.toggle("active", view === "spec");
+      document.getElementById("tabHome").setAttribute("aria-current", view === "home" ? "page" : "false");
+      document.getElementById("tabSpec").setAttribute("aria-current", view === "spec" ? "page" : "false");
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    // Event Bindings
+    document.getElementById("btnLang").addEventListener("click", () => {
+      state.lang = state.lang === "en" ? "zh" : "en";
+      localStorage.setItem("qzq_lang", state.lang);
+      render();
+    });
+
+    document.getElementById("btnTheme").addEventListener("click", () => {
+      state.theme = state.theme === "dark" ? "light" : "dark";
+      applyTheme();
+    });
+
+    document.getElementById("btnGrid").addEventListener("click", (e) => {
+      const active = document.body.classList.toggle("show-grid");
+      e.currentTarget.setAttribute("aria-pressed", String(active));
+    });
+
+    document.getElementById("tabHome").addEventListener("click", () => setView("home"));
+    document.getElementById("tabSpec").addEventListener("click", () => setView("spec"));
+    document.querySelectorAll(".anchor-link").forEach(a => {
+      a.addEventListener("click", () => { if (state.view !== "home") setView("home"); });
+    });
+
+    document.getElementById("projectFilters").addEventListener("click", (e) => {
+      const btn = e.target.closest(".filter-chip");
+      if (!btn) return;
+      state.category = btn.getAttribute("data-cat");
+      render();
+    });
+
+    document.getElementById("btnCopyEmail").addEventListener("click", async () => {
+      if (!state.data) return;
+      const addr = `${state.data.profile.email.user}@${state.data.profile.email.domain}`;
+      try {
+        await navigator.clipboard.writeText(addr);
+        const hint = document.getElementById("emailHint");
+        hint.textContent = I18N[state.lang].copied;
+        setTimeout(() => { hint.textContent = I18N[state.lang].copy; }, 1600);
+      } catch {
+        window.location.href = `mailto:${addr}`;
+      }
+    });
+
+    const cvModal = document.getElementById("cvModal");
+    const closeCv = () => cvModal.classList.remove("open");
+    document.getElementById("btnOpenCv").addEventListener("click", () => cvModal.classList.add("open"));
+    document.getElementById("btnCloseCv").addEventListener("click", closeCv);
+    document.getElementById("btnCloseCv2").addEventListener("click", closeCv);
+    cvModal.addEventListener("click", (e) => { if (e.target === cvModal) closeCv(); });
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeCv(); });
+
+    // Bootstrap
+    buildGridOverlay();
+    applyTheme();
+    fetch("./data.json", { cache: "no-cache" })
+      .then(res => {
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        return res.json();
+      })
+      .then(json => {
+        state.data = json;
+        render();
+      })
+      .catch(() => {
+        document.getElementById("loadError").style.display = "block";
+      });
+  </script>
+</body>
+</html>
