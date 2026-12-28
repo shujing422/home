@@ -8,6 +8,7 @@
   <meta property="og:title" content="Jing Shu (Ziquan Qiao) — Academic Homepage" />
   <meta property="og:description" content="Machine Learning, LLMs, and Multimodal Webpage Understanding." />
   <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
   <style>
     /* =====================================================================
        6-System Harmonized Design Tokens
@@ -649,7 +650,7 @@
     <div class="load-error" id="loadError" role="alert">
       <strong>Unable to fetch <code>./data.json</code></strong><br />
       If you opened <code>index.html</code> directly via <code>file://</code>, browsers block local JSON requests for security.
-      Run <code>python -m http.server 8000</code> in this folder and visit <code>http://localhost:8000</code>, or deploy directly to Cloudflare Pages.
+      Run <code>npm run dev</code> (Cloudflare Workers) or <code>npm run pages:dev</code> (Cloudflare Pages) in this folder, or deploy directly to Cloudflare Workers / Pages.
     </div>
 
     <!-- Main Homepage View -->
@@ -848,11 +849,11 @@
 
     function esc(str) {
       return String(str ?? "")
-        .replace(/&/g, "&")
-        .replace(/</g, "<")
-        .replace(/>/g, ">")
-        .replace(/"/g, """)
-        .replace(/'/g, "'");
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
     }
 
     function tObj(val) {
