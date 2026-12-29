@@ -149,30 +149,7 @@
     }
   ],
   "news": [],
-  "honors": [
-    {
-      "year": "High School",
-      "title": {
-        "en": "CSP-S, Round 2 — Second Prize",
-        "zh": "CSP-S 提高组第二轮二等奖"
-      },
-      "note": {
-        "en": "China Computer Federation (CCF) · Senior Division",
-        "zh": "中国计算机学会（CCF）· 提高组"
-      }
-    },
-    {
-      "year": "High School",
-      "title": {
-        "en": "NOIP, Third Prize",
-        "zh": "NOIP 三等奖"
-      },
-      "note": {
-        "en": "National Olympiad in Informatics in Provinces",
-        "zh": "全国青少年信息学奥林匹克联赛"
-      }
-    }
-  ],
+  "honors": [],
   "skills": [
     {
       "group": {

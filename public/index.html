@@ -818,6 +818,7 @@
         projects: "Selected Projects",
         news: "News",
         background: "Honors & Technical Stack",
+        skillsOnly: "Technical Stack",
         all: "All",
         blindTitle: "Double-Blind Review Policy",
         cvBtn: "Curriculum Vitae (PDF)",
@@ -831,6 +832,7 @@
         projects: "代表性工程项目",
         news: "近期动态",
         background: "竞赛荣誉与技术栈",
+        skillsOnly: "技术栈",
         all: "全部",
         blindTitle: "双盲评审保密说明",
         cvBtn: "学术简历 (CV.pdf)",
@@ -1003,13 +1005,24 @@
         </li>
       `).join("");
 
-      // Honors
-      document.getElementById("honorsList").innerHTML = (d.honors || []).map(h => `
-        <li class="dense-item">
-          <span class="dense-key">${esc(h.year)}</span>
-          <div class="dense-val"><strong>${esc(tObj(h.title))}</strong> — ${esc(tObj(h.note))}</div>
-        </li>
-      `).join("");
+      // Honors (hide list and simplify heading when empty)
+      const honors = d.honors || [];
+      const honorsEl = document.getElementById("honorsList");
+      const bgTitleEl = document.querySelector('#background [data-i18n="background"]');
+      if (honors.length > 0) {
+        honorsEl.style.display = "block";
+        honorsEl.innerHTML = honors.map(h => `
+          <li class="dense-item">
+            <span class="dense-key">${esc(h.year)}</span>
+            <div class="dense-val"><strong>${esc(tObj(h.title))}</strong> — ${esc(tObj(h.note))}</div>
+          </li>
+        `).join("");
+        if (bgTitleEl) bgTitleEl.textContent = dict.background;
+      } else {
+        honorsEl.style.display = "none";
+        honorsEl.innerHTML = "";
+        if (bgTitleEl) bgTitleEl.textContent = dict.skillsOnly;
+      }
 
       // Skills
       document.getElementById("skillsList").innerHTML = (d.skills || []).map(s => `
